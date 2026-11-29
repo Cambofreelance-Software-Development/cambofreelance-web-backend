@@ -35,3 +35,6 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### Spring Profile ###
+/src/main/resource/application-local.yaml
